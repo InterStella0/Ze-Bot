@@ -261,7 +261,7 @@ public sealed class ZeBotsPlugin : BasePlugin
             Logger.LogWarning(error, "Could not get the CS2-Bot-Controller API");
         }
         if (_api is null) Logger.LogWarning("CS2-Bot-Controller is not loaded; ZeBots leaves every bot to the stock AI");
-        else Logger.LogInformation("ZeBots is driving bots (CS2-Bot-Controller ABI {Abi})", _api.AbiVersion);
+        else Logger.LogInformation("ZeBots is driving bots (CS2-Bot-Controller API {Api})", _api.ApiVersion);
     }
 
     public override void Unload(bool hotReload) => ReleaseAll();

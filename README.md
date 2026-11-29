@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/f3543098-1578-415c-8fee-33621d4ae056
 
 - [Metamod:Source](https://www.sourcemm.net/) 2.x for CS2.
 - [CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp) v1.0.376 or newer.
-- [CS2-Bot-Controller](https://github.com/XBribo/CS2-Bot-Controller) v0.7.1: the Metamod plugin
+- [CS2-Bot-Controller](https://github.com/XBribo/CS2-Bot-Controller) v0.9.2: the Metamod plugin
   and the `BotController-CSS-API` archive. Without it ZeBots logs a warning and leaves bots to the
   stock AI.
 - A Zombie Escape setup with humans on CT, zombies on T, and T infecting (e.g. ZombieReloaded).

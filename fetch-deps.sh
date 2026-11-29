@@ -6,8 +6,8 @@
 # to share the API (ABI).
 set -euo pipefail
 
-version="0.7.1"
-sha256="c6abd6434e730e70e73133d812959e6eb8d66d3bea82c669ee92f92a125351ea"
+version="0.9.2"
+sha256="7df375d7f333d51ff10a2cdd112a7cc71402450918aa704399fa925b46b26877"
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 deps="$here/deps"
 target="$deps/BotControllerApi.dll"
